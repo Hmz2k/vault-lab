@@ -1,4 +1,4 @@
-# Nettbutikken får bare lese sine egne hemmeligheter
+# NNettbutikken får bare lese sine egne hemmeligheter
 path "secret/data/nettbutikk/*" {
   capabilities = ["read"]
 }
