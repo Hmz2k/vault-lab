@@ -4,7 +4,7 @@ I dette prosjektet satte jeg opp HashiCorp Vault og en PostgreSQL database i Doc
 
 Underveis fant jeg to måter passordene mine kunne lekke på, og fikset begge. Til slutt lot jeg Vault lage databasepassord som slettes av seg selv etter kort tid.
 
-Alle passord i prosjektet er falske og laget bare for testing..
+Alle passord i prosjektet er falske og laget bare for testing.
 
 ## Hvorfor
 
